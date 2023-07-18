@@ -61,7 +61,7 @@ The pi pico is based on the RP2040 microcontroller. The PIO is a novel feature o
 
 The PIO program is remarkably simple:
 
-..code::
+::
     
     .program nco
 	set pins, 0
