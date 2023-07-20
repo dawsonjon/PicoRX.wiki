@@ -7,7 +7,7 @@ Pi Pico Rx is a minimal SDR receiver based around the [Raspberry Pi Pico](https:
 
 ![image](https://raw.githubusercontent.com/wiki/dawsonjon/PicoRX/images/QSD.png)
 
-A quadrature oscillator is generated using the PIO feature of the RP2040. This eliminates the need to use an external programable oscillator. Without overclocking the device this supports frequencies up to about 30MHz, conveniently covering the LW, MW and SW bands.
+A quadrature oscillator is generated using the PIO feature of the RP2040. This eliminates the need to use an external programmable oscillator. Without overclocking the device this supports frequencies up to about 30MHz, conveniently covering the LW, MW and SW bands.
 
 The IQ output from the QSD is amplified using a high-speed, low-noise op-amp. The I and Q channels are sampled by the built-in ADC which provides 250kHz of bandwidth. The dual-core ARM Cortex M0 processor implements the Digital Signal Processing algorithms, demodulating AM, FM, SSB and CW to produce an audio output.
 
