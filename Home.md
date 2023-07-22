@@ -30,10 +30,7 @@ This isn't a new idea by any means, there are loads of SDR designs out there. So
 + [qex](https://www.arrl.org/files/file/Technology/tis/info/pdf/020708qex013.pdf)
 + [Teensy-Convolutional SDR](https://github.com/DD4WH/Teensy-ConvolutionSDR)
 
-The two main innovations introduced by the Pi Pico RX are:
-+ The ability to sample IQ data giving 250kHz of bandwidth using a single channel ADC in round-robin mode.
-+ Eliminating the external oscillator (e.g. SI5351) by using the PIO feature of the RP2040 microcontroller to generate the oscillator directly.
-
+This wiki covers the finer points of the hardware and software design, but here is an overview of the new features introduced by the Pi Pico Rx. 
 
 Sampling IQ data using a round-robin ADC
 ----------------------------------------
