@@ -22,7 +22,7 @@ This isn't a new idea by any means, there are loads of SDR designs out there. So
 + [softrock SDR](https://www.wb5rvz.org/)
 + [QRP Labs](https://www.qrp-labs.com/receiver.html)
 + [mcHF](http://www.m0nka.co.uk/)
-+ [elecraft KX3](https://elecraft.com/products/kx3-all-mode-160-6-m-transceiver)he
++ [elecraft KX3](https://elecraft.com/products/kx3-all-mode-160-6-m-transceiver)
 + [usdx](https://github.com/threeme3/usdx)
 + [(tr)uSDX](https://dl2man.de/)
 + [uSDR-pico](https://github.com/ArjanteMarvelde/uSDR-pico)
@@ -30,7 +30,7 @@ This isn't a new idea by any means, there are loads of SDR designs out there. So
 + [qex](https://www.arrl.org/files/file/Technology/tis/info/pdf/020708qex013.pdf)
 + [Teensy-Convolutional SDR](https://github.com/DD4WH/Teensy-ConvolutionSDR)
 
-This wiki covers the finer points of the hardware and software design, but here is an overview of the new features introduced by the Pi Pico Rx. 
+Continuing in the spirit of knowledge sharing, I have attempted to describe the finer details of the hardware and software in this wiki, starting here with an overview of the new features introduced by the Pi Pico Rx that I haven't seen before in other designs. 
 
 Sampling IQ data using a round-robin ADC
 ----------------------------------------
