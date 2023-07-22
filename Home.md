@@ -15,6 +15,25 @@ Audio output is provided using a PWM followed by a low-pass filter. At first, I 
 
 A cobbled-together prototype proves that it is possible to build an HF SDR receiver using a Pi Pico, an analogue switch, an op-amp and a handful of discrete components.
 
+Other SDR Receivers
+-------------------
+This isn't a new idea by any means, there are loads of SDR designs out there. Some use a PC soundcard, others use a built-in CPU for the SDR. The uSDX project even does the DSP processing using an 8-bit micro! I have put a list of links to some of the other projects that have inspired me. Each of these projects introduces new ideas and innovations. I hope that the Pi Pico Rx has introduced some of its own evolutionary developments that might inspire others with their designs.
+
++ [softrock SDR](https://www.wb5rvz.org/)
++ [QRP Labs](https://www.qrp-labs.com/receiver.html)
++ [mcHF](http://www.m0nka.co.uk/)
++ [elecraft KX3](https://elecraft.com/products/kx3-all-mode-160-6-m-transceiver)he
++ [usdx](https://github.com/threeme3/usdx)
++ [(tr)uSDX](https://dl2man.de/)
++ [uSDR-pico](https://github.com/ArjanteMarvelde/uSDR-pico)
++ [compact-si5351-based-sdr](https://circuitsalad.com/2020/01/06/compact-si5351-based-sdr/)
++ [qex](https://www.arrl.org/files/file/Technology/tis/info/pdf/020708qex013.pdf)
++ [Teensy-Convolutional SDR](https://github.com/DD4WH/Teensy-ConvolutionSDR)
+
+The two main innovations introduced by the Pi Pico RX are:
++ The ability to sample IQ data giving 250kHz of bandwidth using a single channel ADC in round-robin mode.
++ Eliminating the external oscillator (e.g. SI5351) by using the PIO feature of the RP2040 microcontroller to generate the oscillator directly.
+
 
 Sampling IQ data using a round-robin ADC
 ----------------------------------------
@@ -70,20 +89,7 @@ The frequency of the NCO can be programmed using the PIO clock divider. This has
 
 At low frequencies, a good resolution can be achieved, but at high frequencies, the step size can be more than 100kHz. However, with a bandwidth of 250kHz, that is still enough to give continuous coverage of the whole frequency range. To compensate for the coarse frequency resolution in the oscillator, a high-resolution frequency shifter is implemented in the software. (The 32-bit phase accumulator has a theoretical resolution of a little over 0.0001 Hz which should be ample.)
 
-Other SDR Receivers
--------------------
-This isn't a new idea by any means, there are loads of SDR designs out there. Some use a PC soundcard, others use a built-in CPU for the SDR. The uSDX project even does the DSP processing using an 8-bit micro! I have put a list of links to some of the other projects that have inspired me. Each of these projects introduces new ideas and innovations. I hope that the Pi Pico Rx has introduced some of its own evolutionary developments that might inspire others with their designs.
 
-[softrock SDR](https://www.wb5rvz.org/)
-[QRP Labs](https://www.qrp-labs.com/receiver.html)
-[mcHF](http://www.m0nka.co.uk/)
-[elecraft KX3](https://elecraft.com/products/kx3-all-mode-160-6-m-transceiver)
-[usdx](https://github.com/threeme3/usdx)
-[(tr)uSDX](https://dl2man.de/)
-[uSDR-pico](https://github.com/ArjanteMarvelde/uSDR-pico)
-[compact-si5351-based-sdr](https://circuitsalad.com/2020/01/06/compact-si5351-based-sdr/)
-[qex](https://www.arrl.org/files/file/Technology/tis/info/pdf/020708qex013.pdf)
-[Teensy-Convolutional SDR](https://github.com/DD4WH/Teensy-ConvolutionSDR)
 
 
 
