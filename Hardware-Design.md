@@ -46,6 +46,10 @@ The Tayloe detector uses a switch rather than an analogue mixer, this gives simi
 
 In practice, strong local AM stations can cause interference, since these tend to be at lower frequencies the low-pass filters do little to attenuate them. Bandpass filters would have given a better performance. I found that fitting an external AM band-stop filter greatly improved the performance in the SW frequency bands.
 
+There are a few online tools that can be used to calculate the filter values, I used [this one](https://markimicrowave.com/technical-resources/tools/lc-filter-design-tool/)
+
+![filter_screenshot](https://github.com/dawsonjon/PicoRX/assets/717535/f3351f99-e2ff-4672-9bc3-3971ebbf2860)
+
 I measured the filter response using a [nanovna](https://nanovna.com/). This takes a lot of guesswork out of the design. I made a direct connection to the filters having partially assembled the PCB. 
 
 ![nano vna connection](https://raw.githubusercontent.com/wiki/dawsonjon/PicoRX/images/nanovna.jpg)
