@@ -1,7 +1,7 @@
 Hardware Design
 ===============
 
-The design aim for the hardware is to make the design as simple and cheap as possible without compromising the performance too much. I have designed a PCB that expands on the basic concept to include a preamplifier and a bank of low-pass filters. To check out the details you can look at the [full Schematics in pdf format](https://github.com/dawsonjon/PicoRX/raw/master/PCB/pico_rx/pipicorx.pdf), but I will walk through some of the details here.
+The design aim for the hardware is to make the design as simple and cheap as possible without compromising the performance too much. I have designed a PCB that expands on the basic concept to include a preamplifier and a bank of low-pass filters. To check out the details you can look at the [full Schematics in pdf format](https://github.com/dawsonjon/PicoRX/blob/master/PCB/pico_rx/pipicorx.pdf), but I will walk through some of the details here.
 
 Raspberry Pi Pico
 -----------------
