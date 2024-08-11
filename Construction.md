@@ -1,3 +1,5 @@
+**Please note, this wiki is no longer maintained, you can find the [latest documentation](https://101-things.readthedocs.io/en/latest/radio_receiver.html) on readthedocs.**
+
 + The full schematics for the PCB can be found [here](https://github.com/dawsonjon/PicoRX/raw/master/PCB/pico_rx/pipicorx.pdf).
 + There are 3 PCBs in total, the front and back panels are contructed from PCBs to form a sandwich enclosure. The Gerber files for the PCBs can be found [here](https://github.com/dawsonjon/PicoRX/raw/master/PCB/pico_rx/gerbers/gerbers.zip), [here](https://github.com/dawsonjon/PicoRX/raw/master/PCB/front_panel/gerbers/gerbers.zip) and [here](https://github.com/dawsonjon/PicoRX/raw/master/PCB/back_panel/gerbers/gerbers.zip).
 + A bill of materials can be found [here](https://github.com/dawsonjon/PicoRX/raw/master/PCB/pico_rx/BOM.ods)
